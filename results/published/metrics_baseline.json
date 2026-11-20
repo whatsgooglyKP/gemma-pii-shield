@@ -1,0 +1,391 @@
+{
+  "n_docs": 500,
+  "clean": false,
+  "rules": false,
+  "overall_strict": {
+    "precision": 0.6111,
+    "recall": 0.4873,
+    "f1": 0.5422,
+    "tp": 1169,
+    "fp": 744,
+    "fn": 1230
+  },
+  "type_agnostic": {
+    "precision": 0.6465,
+    "recall": 0.5123,
+    "f1": 0.5716,
+    "tp": 1229,
+    "fp": 672,
+    "fn": 1170
+  },
+  "per_label": {
+    "Country": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    "ZipCode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0
+    },
+    "account_number": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    "account_pin": {
+      "precision": 0.5,
+      "recall": 0.375,
+      "f1": 0.4286,
+      "tp": 6,
+      "fp": 6,
+      "fn": 10
+    },
+    "address": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 7,
+      "fn": 0
+    },
+    "api_key": {
+      "precision": 0.25,
+      "recall": 0.3333,
+      "f1": 0.2857,
+      "tp": 2,
+      "fp": 6,
+      "fn": 4
+    },
+    "bank_routing_number": {
+      "precision": 0.5714,
+      "recall": 0.4444,
+      "f1": 0.5,
+      "tp": 4,
+      "fp": 3,
+      "fn": 5
+    },
+    "bban": {
+      "precision": 0.8889,
+      "recall": 0.4706,
+      "f1": 0.6154,
+      "tp": 8,
+      "fp": 1,
+      "fn": 9
+    },
+    "city": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 8,
+      "fn": 0
+    },
+    "company": {
+      "precision": 0.6959,
+      "recall": 0.5019,
+      "f1": 0.5832,
+      "tp": 135,
+      "fp": 59,
+      "fn": 134
+    },
+    "country": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 0
+    },
+    "credit_card_number": {
+      "precision": 0.7273,
+      "recall": 1.0,
+      "f1": 0.8421,
+      "tp": 8,
+      "fp": 3,
+      "fn": 0
+    },
+    "credit_card_security_code": {
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f1": 0.6667,
+      "tp": 5,
+      "fp": 2,
+      "fn": 3
+    },
+    "customer_id": {
+      "precision": 0.3333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "tp": 7,
+      "fp": 14,
+      "fn": 7
+    },
+    "date": {
+      "precision": 0.4985,
+      "recall": 0.2591,
+      "f1": 0.341,
+      "tp": 164,
+      "fp": 165,
+      "fn": 469
+    },
+    "date_of_birth": {
+      "precision": 0.4651,
+      "recall": 0.9091,
+      "f1": 0.6154,
+      "tp": 20,
+      "fp": 23,
+      "fn": 2
+    },
+    "date_time": {
+      "precision": 0.0926,
+      "recall": 1.0,
+      "f1": 0.1695,
+      "tp": 5,
+      "fp": 49,
+      "fn": 0
+    },
+    "driver_license_number": {
+      "precision": 0.8571,
+      "recall": 0.4286,
+      "f1": 0.5714,
+      "tp": 6,
+      "fp": 1,
+      "fn": 8
+    },
+    "email": {
+      "precision": 0.84,
+      "recall": 0.84,
+      "f1": 0.84,
+      "tp": 84,
+      "fp": 16,
+      "fn": 16
+    },
+    "employee_id": {
+      "precision": 0.9,
+      "recall": 0.6923,
+      "f1": 0.7826,
+      "tp": 9,
+      "fp": 1,
+      "fn": 4
+    },
+    "exchange_location": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "fax": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    "first_name": {
+      "precision": 0.125,
+      "recall": 0.381,
+      "f1": 0.1882,
+      "tp": 8,
+      "fp": 56,
+      "fn": 13
+    },
+    "iban": {
+      "precision": 0.5833,
+      "recall": 0.7778,
+      "f1": 0.6667,
+      "tp": 7,
+      "fp": 5,
+      "fn": 2
+    },
+    "ipv4": {
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "f1": 0.6667,
+      "tp": 10,
+      "fp": 5,
+      "fn": 5
+    },
+    "ipv6": {
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "tp": 10,
+      "fp": 0,
+      "fn": 2
+    },
+    "jurisdiction": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    "last_name": {
+      "precision": 0.0192,
+      "recall": 0.2,
+      "f1": 0.0351,
+      "tp": 1,
+      "fp": 51,
+      "fn": 4
+    },
+    "local_latlng": {
+      "precision": 0.75,
+      "recall": 0.9,
+      "f1": 0.8182,
+      "tp": 9,
+      "fp": 3,
+      "fn": 1
+    },
+    "name": {
+      "precision": 0.838,
+      "recall": 0.4695,
+      "f1": 0.6018,
+      "tp": 269,
+      "fp": 52,
+      "fn": 304
+    },
+    "passport_number": {
+      "precision": 0.8333,
+      "recall": 0.7692,
+      "f1": 0.8,
+      "tp": 10,
+      "fp": 2,
+      "fn": 3
+    },
+    "password": {
+      "precision": 0.6,
+      "recall": 0.6667,
+      "f1": 0.6316,
+      "tp": 6,
+      "fp": 4,
+      "fn": 3
+    },
+    "phone_number": {
+      "precision": 0.7807,
+      "recall": 0.9889,
+      "f1": 0.8725,
+      "tp": 89,
+      "fp": 25,
+      "fn": 1
+    },
+    "policy_number": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "postal_code": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "postcode": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "ssn": {
+      "precision": 0.6875,
+      "recall": 0.8462,
+      "f1": 0.7586,
+      "tp": 11,
+      "fp": 5,
+      "fn": 2
+    },
+    "state": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0
+    },
+    "street_address": {
+      "precision": 0.6913,
+      "recall": 0.7312,
+      "f1": 0.7107,
+      "tp": 253,
+      "fp": 113,
+      "fn": 93
+    },
+    "swift_bic_code": {
+      "precision": 0.4545,
+      "recall": 0.4167,
+      "f1": 0.4348,
+      "tp": 5,
+      "fp": 6,
+      "fn": 7
+    },
+    "time": {
+      "precision": 0.3929,
+      "recall": 0.0859,
+      "f1": 0.141,
+      "tp": 11,
+      "fp": 17,
+      "fn": 117
+    },
+    "user_name": {
+      "precision": 0.3182,
+      "recall": 0.7778,
+      "f1": 0.4516,
+      "tp": 7,
+      "fp": 15,
+      "fn": 2
+    }
+  },
+  "per_language": {
+    "English": {
+      "precision": 0.6182,
+      "recall": 0.5326,
+      "f1": 0.5722,
+      "tp": 646,
+      "fp": 399,
+      "fn": 567
+    },
+    "Spanish": {
+      "precision": 0.6025,
+      "recall": 0.441,
+      "f1": 0.5093,
+      "tp": 523,
+      "fp": 345,
+      "fn": 663
+    }
+  },
+  "leak": {
+    "gold_span_occurrences": 3544,
+    "leak_any_rate": 0.502,
+    "leak_full_rate": 0.4501,
+    "doc_leak_rate_any": 0.754
+  },
+  "invalid_json_rate": 0.008,
+  "leak_offset": {
+    "gold_spans": 3101,
+    "leak_rate": 0.4528,
+    "doc_leak_rate": 0.754
+  },
+  "mean_new_tokens": 126.3,
+  "retried": 0
+}

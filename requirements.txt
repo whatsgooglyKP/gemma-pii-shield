@@ -1,0 +1,9 @@
+pandas
+pyarrow
+huggingface_hub
+pytest
+transformers==5.20.2
+peft
+bitsandbytes
+accelerate
+matplotlib

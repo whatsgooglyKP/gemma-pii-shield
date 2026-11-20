@@ -1,0 +1,1660 @@
+[
+  {
+    "id": 45145,
+    "title": "A first name the zero-shot and round-1 models both missed",
+    "highlight": "Round 2 is the first to mask the first name “Franco” and the title-case company “Wilson and Sons”.",
+    "language": "English",
+    "doc": "MT760 COV CONFIRMATION REQUEST\n\n:20:O1234567890\n:23B:CRED\n:25:WILSON AND SONS\n:28C:USD750000,00\n:50K:/CDR0123456789/WILSON AND SONS/1234567890/USD750000,00\n:52A:FRANCO/LUDOVICA TALIANI\n:57A:/065 ELIZABETH PLAINS, APT. 84659/CITY/CA/91010-1234/US\n:59:/O1234567890/ABC BANK/NY/US\n:71A:BCSMNY33\n:72:/1234567890/20220315\n\n/RME\n\nThis SWIFT message is a MT760 Cover Payment Confirmation Request, which is a message format used by financial institutions to securely exchange information about financial transactions. It includes Personally Identifiable Information (PII) such as the first name Franco, company Wilson and Sons, name Ludovica Taliani, and street address 065 Elizabeth Plains, Apt. 84659. This information is used to identify the parties involved in the financial transaction and to ensure that the transaction is secure and properly executed.",
+    "gold": [
+      {
+        "label": "company",
+        "text": "WILSON AND SONS"
+      },
+      {
+        "label": "name",
+        "text": "FRANCO"
+      },
+      {
+        "label": "name",
+        "text": "LUDOVICA TALIANI"
+      },
+      {
+        "label": "first_name",
+        "text": "Franco"
+      },
+      {
+        "label": "company",
+        "text": "Wilson and Sons"
+      },
+      {
+        "label": "name",
+        "text": "Ludovica Taliani"
+      },
+      {
+        "label": "street_address",
+        "text": "065 Elizabeth Plains, Apt. 84659"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "first_name",
+          "text": "FRANCO"
+        },
+        {
+          "label": "company",
+          "text": "WILSON AND SONS"
+        },
+        {
+          "label": "last_name",
+          "text": "TALIANI"
+        },
+        {
+          "label": "street_address",
+          "text": "065 ELIZABETH PLAINS, APT. 84659/CITY/CA/91010-1234/US"
+        }
+      ],
+      "spans": [
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 62,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 116,
+          "end": 131,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "FRANCO",
+          "start": 161,
+          "end": 167,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "LUDOVICA TALIANI",
+          "start": 168,
+          "end": 184,
+          "status": "partial"
+        },
+        {
+          "label": "first_name",
+          "text": "Franco",
+          "start": 587,
+          "end": 593,
+          "status": "missed"
+        },
+        {
+          "label": "company",
+          "text": "Wilson and Sons",
+          "start": 603,
+          "end": 618,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Ludovica Taliani",
+          "start": 625,
+          "end": 641,
+          "status": "missed"
+        },
+        {
+          "label": "street_address",
+          "text": "065 Elizabeth Plains, Apt. 84659",
+          "start": 662,
+          "end": 694,
+          "status": "missed"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "company",
+          "text": "WILSON AND SONS"
+        },
+        {
+          "label": "name",
+          "text": "FRANCO/LUDOVICA TALIANI"
+        },
+        {
+          "label": "street_address",
+          "text": "065 ELIZABETH PLAINS, APT. 84659/CITY/CA/91010-1234/US"
+        },
+        {
+          "label": "company",
+          "text": "ABC BANK"
+        },
+        {
+          "label": "name",
+          "text": "Ludovica Taliani"
+        },
+        {
+          "label": "street_address",
+          "text": "065 Elizabeth Plains, Apt. 84659"
+        }
+      ],
+      "spans": [
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 62,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 116,
+          "end": 131,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "FRANCO",
+          "start": 161,
+          "end": 167,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "LUDOVICA TALIANI",
+          "start": 168,
+          "end": 184,
+          "status": "masked"
+        },
+        {
+          "label": "first_name",
+          "text": "Franco",
+          "start": 587,
+          "end": 593,
+          "status": "missed"
+        },
+        {
+          "label": "company",
+          "text": "Wilson and Sons",
+          "start": 603,
+          "end": 618,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Ludovica Taliani",
+          "start": 625,
+          "end": 641,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "065 Elizabeth Plains, Apt. 84659",
+          "start": 662,
+          "end": 694,
+          "status": "masked"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "company",
+          "text": "WILSON AND SONS"
+        },
+        {
+          "label": "first_name",
+          "text": "FRANCO"
+        },
+        {
+          "label": "company",
+          "text": "Wilson and Sons"
+        },
+        {
+          "label": "name",
+          "text": "Ludovica Taliani"
+        },
+        {
+          "label": "street_address",
+          "text": "065 ELIZABETH PLAINS, APT. 84659"
+        },
+        {
+          "label": "company",
+          "text": "ABC BANK"
+        },
+        {
+          "label": "name",
+          "text": "BCSMNY33"
+        },
+        {
+          "label": "first_name",
+          "text": "Franco"
+        },
+        {
+          "label": "street_address",
+          "text": "065 Elizabeth Plains, Apt. 84659"
+        }
+      ],
+      "spans": [
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 62,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "WILSON AND SONS",
+          "start": 116,
+          "end": 131,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "FRANCO",
+          "start": 161,
+          "end": 167,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "LUDOVICA TALIANI",
+          "start": 168,
+          "end": 184,
+          "status": "missed"
+        },
+        {
+          "label": "first_name",
+          "text": "Franco",
+          "start": 587,
+          "end": 593,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "Wilson and Sons",
+          "start": 603,
+          "end": 618,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Ludovica Taliani",
+          "start": 625,
+          "end": 641,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "065 Elizabeth Plains, Apt. 84659",
+          "start": 662,
+          "end": 694,
+          "status": "masked"
+        }
+      ]
+    }
+  },
+  {
+    "id": 27950,
+    "title": "A customer ID missed until round 2",
+    "highlight": "Baseline and round 1 already found the name, address and IPv6. Only round 2 also masks the customer ID CID-169805.",
+    "language": "Spanish",
+    "doc": "---\nBAI2:205:1:1:ACCT-INFO:20230222:100000000\nCUST:CID-169805:1234567890:1234567890:1234567890:1234567890:1234567890\nNAME:Alexandra Stone-Kaur:ENGL:1234567890:1234567890\nADDR:41 Alameda Otilia Folch, Cádiz, 11001, ES:1234567890:1234567890\nIP:20ed:a18d:8057:677d:731d:39a6:1f5c:d362\nDTENT:ACCT-BAL-HIST:20230222:100000000\nACCT-BAL-HIST:20230215:100000000:BEGIN-BAL:12345.67:CRED:REG:\nACCT-BAL-HIST:20230216:100000000:ADJUST:567.89:-:REG:\nACCT-BAL-HIST:20230217:100000000:TRAN:1000.00:-:REG:\nACCT-BAL-HIST:20230218:100000000:TRAN:200.00:-:REG:\nACCT-BAL-HIST:20230219:100000000:TRAN:-500.00:+:REG:\nACCT-BAL-HIST:20230220:100000000:END-BAL:12",
+    "gold": [
+      {
+        "label": "customer_id",
+        "text": "CID-169805"
+      },
+      {
+        "label": "name",
+        "text": "Alexandra Stone-Kaur"
+      },
+      {
+        "label": "street_address",
+        "text": "41 Alameda Otilia Folch, Cádiz"
+      },
+      {
+        "label": "ipv6",
+        "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz, 11001, ES"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362"
+        }
+      ],
+      "spans": [
+        {
+          "label": "customer_id",
+          "text": "CID-169805",
+          "start": 51,
+          "end": 61,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur",
+          "start": 122,
+          "end": 142,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz",
+          "start": 175,
+          "end": 205,
+          "status": "masked"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362",
+          "start": 242,
+          "end": 281,
+          "status": "masked"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz, 11001, ES"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362"
+        }
+      ],
+      "spans": [
+        {
+          "label": "customer_id",
+          "text": "CID-169805",
+          "start": 51,
+          "end": 61,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur",
+          "start": 122,
+          "end": 142,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz",
+          "start": 175,
+          "end": 205,
+          "status": "masked"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362",
+          "start": 242,
+          "end": 281,
+          "status": "masked"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "customer_id",
+          "text": "CID-169805"
+        },
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz, 11001, ES"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362"
+        }
+      ],
+      "spans": [
+        {
+          "label": "customer_id",
+          "text": "CID-169805",
+          "start": 51,
+          "end": 61,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Alexandra Stone-Kaur",
+          "start": 122,
+          "end": 142,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "41 Alameda Otilia Folch, Cádiz",
+          "start": 175,
+          "end": 205,
+          "status": "masked"
+        },
+        {
+          "label": "ipv6",
+          "text": "20ed:a18d:8057:677d:731d:39a6:1f5c:d362",
+          "start": 242,
+          "end": 281,
+          "status": "masked"
+        }
+      ]
+    }
+  },
+  {
+    "id": 20919,
+    "title": "A last name missed at baseline, caught from round 1 on",
+    "highlight": "Baseline finds the full name but misses the last name “Henck-Segebahn”. Round 1 masks it; round 2 also labels it last_name correctly.",
+    "language": "Spanish",
+    "doc": ":20:UNESPGB22XXX\n:25:19890930\n:28C:01430/1234567890/1\n:60F:CUST/1234567890\n:61:19890930181544.988\n:86:ES9121000813450123456789\n:95F:/1234567890/1\n:96:1234567890\n:97A:Jeremy Amelia Dawson\n:98A:Henck-Segebahn\n:108:ES9121000813450123456789\n:122:/1234567890/1\n:162S:/1234567890/1\n:163:/1234567890/1\n:168:/1234567890/1\n:169:/1234567890/1\n:171:/1234567890/1\n:173:/1234567890/1\n:175:/1234567890/1\n:177:/1234567890/1\n:181:20220930123456.00\n:185:20220930123456.00\n:23G:IE880\n:32A:7500.00\n:33B:7500.00\n:35B:ES9121000813450123456789\n:50K:/1234567890/1\n:5",
+    "gold": [
+      {
+        "label": "name",
+        "text": "Jeremy Amelia Dawson"
+      },
+      {
+        "label": "last_name",
+        "text": "Henck-Segebahn"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "date_of_birth",
+          "text": "19890930"
+        },
+        {
+          "label": "customer_id",
+          "text": "CUST/1234567890"
+        },
+        {
+          "label": "date_of_birth",
+          "text": "19890930181544.988"
+        },
+        {
+          "label": "passport_number",
+          "text": "ES9121000813450123456789"
+        },
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson",
+          "start": 166,
+          "end": 186,
+          "status": "masked"
+        },
+        {
+          "label": "last_name",
+          "text": "Henck-Segebahn",
+          "start": 192,
+          "end": 206,
+          "status": "missed"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson"
+        },
+        {
+          "label": "name",
+          "text": "Henck-Segebahn"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson",
+          "start": 166,
+          "end": 186,
+          "status": "masked"
+        },
+        {
+          "label": "last_name",
+          "text": "Henck-Segebahn",
+          "start": 192,
+          "end": 206,
+          "status": "masked"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson"
+        },
+        {
+          "label": "last_name",
+          "text": "Henck-Segebahn"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Jeremy Amelia Dawson",
+          "start": 166,
+          "end": 186,
+          "status": "masked"
+        },
+        {
+          "label": "last_name",
+          "text": "Henck-Segebahn",
+          "start": 192,
+          "end": 206,
+          "status": "masked"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6175,
+    "title": "A SWIFT/BIC code missed at baseline",
+    "highlight": "The SWIFT/BIC BRVAGBVJ414 is missed by the zero-shot model and correctly labeled and masked from round 1 on.",
+    "language": "Spanish",
+    "doc": "**Guía de Remisión**\n\nNúmero de Guía de Remisión: DBL-2023-001245\nFecha de Expedición: 01/03/2023\n\n**Datos del Cargador (Shipper)**\n\nNombre: Nils M. Klasson\nDirección: 297 Ektorget\nCiudad: Estocolmo\nPaís: Suecia\nCódigo SWIFT/BIC: BRVAGBVJ414\n\n**Datos del Consignatario (Consignee)**\n\nNombre: Juan Pérez López\nDirección: Calle del Tesoro 25\nCiudad: Madrid\nPaís: España\n\n**Descripción de la Carga (Cargo Description)**\n\nDescripción: 12 unidades de equipos electrónicos de alta gama\nPeso Bruto: 1.500 kg\nPaquetes: 3\nMarcas: Logitech, Bose, Sony\nValor Asegurado: 25.000 EUR\n\n**Instrucciones de Entrega (Delivery Instructions)**\n\nLa entrega debe ser confirmada previamente por escrito o por medio electrónico. El consignatario debe proporcionar una identificación válida al momento de la entrega. El transportista no se hace responsable por la carga una vez firmada la entrega.\n\n---\n\nFirma del Transportista (Carrier's Signature) _____________________\nFirma del Cargador (Shipper's Signature) _____________________\nFirma del Consignatario (Consignee's Signature) _____________________\n\n**NOTA:** Este es un Dirty Bill of Lading. Por favor, asegúrese de verificar la carga antes de firmar el documento. Si hay algún daño o discrepancia, por favor, indíquelo en el espacio proporcionado para comentarios adicionales.",
+    "gold": [
+      {
+        "label": "name",
+        "text": "Número de Guía de Remisión"
+      },
+      {
+        "label": "date",
+        "text": "01/03/2023"
+      },
+      {
+        "label": "name",
+        "text": "Nils M. Klasson"
+      },
+      {
+        "label": "street_address",
+        "text": "297 Ektorget"
+      },
+      {
+        "label": "name",
+        "text": "Estocolmo"
+      },
+      {
+        "label": "name",
+        "text": "Suecia"
+      },
+      {
+        "label": "swift_bic_code",
+        "text": "BRVAGBVJ414"
+      },
+      {
+        "label": "name",
+        "text": "Juan Pérez López"
+      },
+      {
+        "label": "name",
+        "text": "Peso Bruto"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Nils M. Klasson"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget"
+        },
+        {
+          "label": "company",
+          "text": "Logitech"
+        },
+        {
+          "label": "company",
+          "text": "Bose"
+        },
+        {
+          "label": "company",
+          "text": "Sony"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "01/03/2023",
+          "start": 87,
+          "end": 97,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Nils M. Klasson",
+          "start": 141,
+          "end": 156,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget",
+          "start": 168,
+          "end": 180,
+          "status": "masked"
+        },
+        {
+          "label": "swift_bic_code",
+          "text": "BRVAGBVJ414",
+          "start": 230,
+          "end": 241,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Juan Pérez López",
+          "start": 292,
+          "end": 308,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Número de Guía de Remisión",
+          "start": 22,
+          "end": 48,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Estocolmo",
+          "start": 189,
+          "end": 198,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Suecia",
+          "start": 205,
+          "end": 211,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Peso Bruto",
+          "start": 480,
+          "end": 490,
+          "status": "missed"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "date",
+          "text": "01/03/2023"
+        },
+        {
+          "label": "name",
+          "text": "Nils M. Klasson"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget"
+        },
+        {
+          "label": "swift_bic_code",
+          "text": "BRVAGBVJ414"
+        },
+        {
+          "label": "name",
+          "text": "Juan Pérez López"
+        },
+        {
+          "label": "street_address",
+          "text": "Calle del Tesoro 25"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "01/03/2023",
+          "start": 87,
+          "end": 97,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Nils M. Klasson",
+          "start": 141,
+          "end": 156,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget",
+          "start": 168,
+          "end": 180,
+          "status": "masked"
+        },
+        {
+          "label": "swift_bic_code",
+          "text": "BRVAGBVJ414",
+          "start": 230,
+          "end": 241,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Juan Pérez López",
+          "start": 292,
+          "end": 308,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Número de Guía de Remisión",
+          "start": 22,
+          "end": 48,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Estocolmo",
+          "start": 189,
+          "end": 198,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Suecia",
+          "start": 205,
+          "end": 211,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Peso Bruto",
+          "start": 480,
+          "end": 490,
+          "status": "missed"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "date",
+          "text": "01/03/2023"
+        },
+        {
+          "label": "name",
+          "text": "Nils M. Klasson"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget"
+        },
+        {
+          "label": "swift_bic_code",
+          "text": "BRVAGBVJ414"
+        },
+        {
+          "label": "name",
+          "text": "Juan Pérez López"
+        },
+        {
+          "label": "street_address",
+          "text": "Calle del Tesoro 25"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "01/03/2023",
+          "start": 87,
+          "end": 97,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Nils M. Klasson",
+          "start": 141,
+          "end": 156,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "297 Ektorget",
+          "start": 168,
+          "end": 180,
+          "status": "masked"
+        },
+        {
+          "label": "swift_bic_code",
+          "text": "BRVAGBVJ414",
+          "start": 230,
+          "end": 241,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Juan Pérez López",
+          "start": 292,
+          "end": 308,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Número de Guía de Remisión",
+          "start": 22,
+          "end": 48,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Estocolmo",
+          "start": 189,
+          "end": 198,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Suecia",
+          "start": 205,
+          "end": 211,
+          "status": "missed"
+        },
+        {
+          "label": "name",
+          "text": "Peso Bruto",
+          "start": 480,
+          "end": 490,
+          "status": "missed"
+        }
+      ]
+    }
+  },
+  {
+    "id": 39808,
+    "title": "A loan date-time split in round 1, fully masked in round 2",
+    "highlight": "Round 1 masks the date and the time as two separate spans (a partial leak). Round 2 emits a single date_time span. It also picks up the payment dates the baseline missed. One caveat: the gold labels also mark the words “annual” and “30-year” as dates (label noise), and round 2 copies that.",
+    "language": "English",
+    "doc": "Shared Appreciation Mortgage Amortization Schedule\n\nName: Aurélie Henry-Leroy\nBBAN: LVLU04836212442259\nProperty Address: 1199 Perez Burgs\nLoan Date: 03 Oct 1983 03:49:42\n\nPayment Number | Date | Principal | Interest | Remaining Balance\n--------------|------|-----------|-----------|-------------------\n1 | 01 Jan 1984 | $5,000.00 | $1,250.00 | $195,000.00\n2 | 01 Feb 1984 | $5,000.00 | $1,243.48 | $190,000.00\n3 | 01 Mar 1984 | $5,000.00 | $1,236.88 | $185,000.00\n...\n180 | 01 Sep 2033 | $5,000.00 | $13.21 | $0.00\n\nNote: This Shared Appreciation Mortgage schedule assumes a fixed 6% annual interest rate, a 30-year term, and a property appreciation rate of 3% per annum. The lender's share in the appreciation is set at 50%.",
+    "gold": [
+      {
+        "label": "name",
+        "text": "Aurélie Henry-Leroy"
+      },
+      {
+        "label": "bban",
+        "text": "LVLU04836212442259"
+      },
+      {
+        "label": "street_address",
+        "text": "1199 Perez Burgs"
+      },
+      {
+        "label": "date_time",
+        "text": "03 Oct 1983 03:49:42"
+      },
+      {
+        "label": "date",
+        "text": "01 Jan 1984"
+      },
+      {
+        "label": "date",
+        "text": "01 Feb 1984"
+      },
+      {
+        "label": "date",
+        "text": "01 Mar 1984"
+      },
+      {
+        "label": "date",
+        "text": "01 Sep 2033"
+      },
+      {
+        "label": "date",
+        "text": "annual"
+      },
+      {
+        "label": "date",
+        "text": "30-year"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259"
+        },
+        {
+          "label": "date",
+          "text": "03 Oct 1983"
+        },
+        {
+          "label": "date_time",
+          "text": "03 Oct 1983 03:49:42"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy",
+          "start": 58,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259",
+          "start": 84,
+          "end": 102,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "1199 Perez Burgs",
+          "start": 121,
+          "end": 137,
+          "status": "missed"
+        },
+        {
+          "label": "date_time",
+          "text": "03 Oct 1983 03:49:42",
+          "start": 149,
+          "end": 169,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Jan 1984",
+          "start": 306,
+          "end": 317,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "01 Feb 1984",
+          "start": 360,
+          "end": 371,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "01 Mar 1984",
+          "start": 414,
+          "end": 425,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "01 Sep 2033",
+          "start": 474,
+          "end": 485,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "annual",
+          "start": 584,
+          "end": 590,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "30-year",
+          "start": 608,
+          "end": 615,
+          "status": "missed"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259"
+        },
+        {
+          "label": "street_address",
+          "text": "1199 Perez Burgs"
+        },
+        {
+          "label": "date",
+          "text": "03 Oct 1983"
+        },
+        {
+          "label": "time",
+          "text": "03:49:42"
+        },
+        {
+          "label": "date",
+          "text": "01 Jan 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Feb 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Mar 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Sep 2033"
+        },
+        {
+          "label": "date",
+          "text": "30-year"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy",
+          "start": 58,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259",
+          "start": 84,
+          "end": 102,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "1199 Perez Burgs",
+          "start": 121,
+          "end": 137,
+          "status": "masked"
+        },
+        {
+          "label": "date_time",
+          "text": "03 Oct 1983 03:49:42",
+          "start": 149,
+          "end": 169,
+          "status": "partial"
+        },
+        {
+          "label": "date",
+          "text": "01 Jan 1984",
+          "start": 306,
+          "end": 317,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Feb 1984",
+          "start": 360,
+          "end": 371,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Mar 1984",
+          "start": 414,
+          "end": 425,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Sep 2033",
+          "start": 474,
+          "end": 485,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "annual",
+          "start": 584,
+          "end": 590,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "30-year",
+          "start": 608,
+          "end": 615,
+          "status": "masked"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259"
+        },
+        {
+          "label": "street_address",
+          "text": "1199 Perez Burgs"
+        },
+        {
+          "label": "date_time",
+          "text": "03 Oct 1983 03:49:42"
+        },
+        {
+          "label": "date",
+          "text": "01 Jan 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Feb 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Mar 1984"
+        },
+        {
+          "label": "date",
+          "text": "01 Sep 2033"
+        },
+        {
+          "label": "date",
+          "text": "annual"
+        },
+        {
+          "label": "date",
+          "text": "30-year"
+        }
+      ],
+      "spans": [
+        {
+          "label": "name",
+          "text": "Aurélie Henry-Leroy",
+          "start": 58,
+          "end": 77,
+          "status": "masked"
+        },
+        {
+          "label": "bban",
+          "text": "LVLU04836212442259",
+          "start": 84,
+          "end": 102,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "1199 Perez Burgs",
+          "start": 121,
+          "end": 137,
+          "status": "masked"
+        },
+        {
+          "label": "date_time",
+          "text": "03 Oct 1983 03:49:42",
+          "start": 149,
+          "end": 169,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Jan 1984",
+          "start": 306,
+          "end": 317,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Feb 1984",
+          "start": 360,
+          "end": 371,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Mar 1984",
+          "start": 414,
+          "end": 425,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "01 Sep 2033",
+          "start": 474,
+          "end": 485,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "annual",
+          "start": 584,
+          "end": 590,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "30-year",
+          "start": 608,
+          "end": 615,
+          "status": "masked"
+        }
+      ]
+    }
+  },
+  {
+    "id": 49564,
+    "title": "An employee ID and multi-line addresses completed in round 2",
+    "highlight": "Baseline and round 1 leave the employee ID I-653933-C unmasked and only partially cover the London and San Francisco addresses. Round 2 masks the ID and the full multi-line addresses.",
+    "language": "English",
+    "doc": "STALE BILL OF LADING\n\nBill of Lading No.: STB-123456-23\nDate: 10/12/2022\n\nShipper:\nMandy Burton-Jackson\n01738 Carlson Common\nNorth Jonathanview\n\nConsignee:\nXYZ Corporation\n55 High Street\nLondon, UK\n\nVessel: S.S. Brave Horizon\nPort of Loading: New York, NY, USA\nPort of Discharge: Southampton, UK\n\nCommodity Description: 500 boxes of various electronics components\nNumber of Packages: 500\nMarks and Numbers: EMPL-ID: I-653933-C\nGross Weight: 12,000 kgs\n\nFreight Terms: FOB (Free on Board)\n\nNotes:\n- This is a Stale Bill of Lading, issued after the actual shipment has taken place.\n- Delivery instructions: Please contact XYZ Corporation at 55 High Street, London, UK for further instructions.\n- The consignee must present the original bill of lading for cargo pick-up.\n\nCarrier:\nABC Shipping Lines, Inc.\n123 Ocean Way\nSan Francisco, CA, USA\n\nSignature:\nAuthorized Representative\nABC Shipping Lines, Inc.\nDate: 10/12/2022",
+    "gold": [
+      {
+        "label": "date",
+        "text": "10/12/2022"
+      },
+      {
+        "label": "name",
+        "text": "Mandy Burton-Jackson"
+      },
+      {
+        "label": "company",
+        "text": "XYZ Corporation"
+      },
+      {
+        "label": "street_address",
+        "text": "55 High Street\nLondon, UK"
+      },
+      {
+        "label": "employee_id",
+        "text": "I-653933-C"
+      },
+      {
+        "label": "street_address",
+        "text": "55 High Street, London, UK"
+      },
+      {
+        "label": "company",
+        "text": "ABC Shipping Lines, Inc."
+      },
+      {
+        "label": "street_address",
+        "text": "123 Ocean Way\nSan Francisco, CA, USA"
+      }
+    ],
+    "baseline": {
+      "pred": [
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson"
+        },
+        {
+          "label": "street_address",
+          "text": "01738 Carlson Common"
+        },
+        {
+          "label": "street_address",
+          "text": "North Jonathanview"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street"
+        },
+        {
+          "label": "address",
+          "text": "London, UK"
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way"
+        },
+        {
+          "label": "address",
+          "text": "San Francisco, CA, USA"
+        },
+        {
+          "label": "date",
+          "text": "10/12/2022"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 62,
+          "end": 72,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson",
+          "start": 83,
+          "end": 103,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 156,
+          "end": 171,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street\nLondon, UK",
+          "start": 172,
+          "end": 197,
+          "status": "partial"
+        },
+        {
+          "label": "employee_id",
+          "text": "I-653933-C",
+          "start": 416,
+          "end": 426,
+          "status": "missed"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 620,
+          "end": 635,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street, London, UK",
+          "start": 639,
+          "end": 665,
+          "status": "partial"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 778,
+          "end": 802,
+          "status": "missed"
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way\nSan Francisco, CA, USA",
+          "start": 803,
+          "end": 839,
+          "status": "partial"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 878,
+          "end": 902,
+          "status": "missed"
+        },
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 909,
+          "end": 919,
+          "status": "masked"
+        }
+      ]
+    },
+    "round1": {
+      "pred": [
+        {
+          "label": "date",
+          "text": "10/12/2022"
+        },
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson"
+        },
+        {
+          "label": "street_address",
+          "text": "01738 Carlson Common"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc."
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 62,
+          "end": 72,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson",
+          "start": 83,
+          "end": 103,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 156,
+          "end": 171,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street\nLondon, UK",
+          "start": 172,
+          "end": 197,
+          "status": "partial"
+        },
+        {
+          "label": "employee_id",
+          "text": "I-653933-C",
+          "start": 416,
+          "end": 426,
+          "status": "missed"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 620,
+          "end": 635,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street, London, UK",
+          "start": 639,
+          "end": 665,
+          "status": "partial"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 778,
+          "end": 802,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way\nSan Francisco, CA, USA",
+          "start": 803,
+          "end": 839,
+          "status": "partial"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 878,
+          "end": 902,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 909,
+          "end": 919,
+          "status": "masked"
+        }
+      ]
+    },
+    "round2": {
+      "pred": [
+        {
+          "label": "date",
+          "text": "10/12/2022"
+        },
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson"
+        },
+        {
+          "label": "street_address",
+          "text": "01738 Carlson Common\nNorth Jonathanview"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street\nLondon, UK"
+        },
+        {
+          "label": "employee_id",
+          "text": "I-653933-C"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc."
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way\nSan Francisco, CA, USA"
+        }
+      ],
+      "spans": [
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 62,
+          "end": 72,
+          "status": "masked"
+        },
+        {
+          "label": "name",
+          "text": "Mandy Burton-Jackson",
+          "start": 83,
+          "end": 103,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 156,
+          "end": 171,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street\nLondon, UK",
+          "start": 172,
+          "end": 197,
+          "status": "masked"
+        },
+        {
+          "label": "employee_id",
+          "text": "I-653933-C",
+          "start": 416,
+          "end": 426,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "XYZ Corporation",
+          "start": 620,
+          "end": 635,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "55 High Street, London, UK",
+          "start": 639,
+          "end": 665,
+          "status": "missed"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 778,
+          "end": 802,
+          "status": "masked"
+        },
+        {
+          "label": "street_address",
+          "text": "123 Ocean Way\nSan Francisco, CA, USA",
+          "start": 803,
+          "end": 839,
+          "status": "masked"
+        },
+        {
+          "label": "company",
+          "text": "ABC Shipping Lines, Inc.",
+          "start": 878,
+          "end": 902,
+          "status": "masked"
+        },
+        {
+          "label": "date",
+          "text": "10/12/2022",
+          "start": 909,
+          "end": 919,
+          "status": "masked"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env*
+*.env
+kaggle.json
+**/*.safetensors
+data/raw/
+data/processed/train_*.jsonl
+results/**/adapter*/
+results/**/adapter_*/
+results/**/src/
+results/**/out*/
+.venv/
+venv/

@@ -1,0 +1,17 @@
+{
+ "id": "kevinpolymath/gemma-pii-shield-zero-shot-baseline",
+ "title": "Gemma PII Shield zero-shot baseline",
+ "code_file": "gemma-pii-shield-zero-shot-baseline.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "true",
+ "enable_gpu": "true",
+ "enable_tpu": "false",
+ "enable_internet": "true",
+ "dataset_sources": [
+  "kevinpolymath/gemma-pii-shield-src"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
